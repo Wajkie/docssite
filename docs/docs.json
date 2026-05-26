@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "My Project",
+    "description": "Replace with a one-sentence description of your project.",
+    "version": "1.0.0",
+    "repo": "https://github.com/your-org/your-repo"
+  },
+  "tools": [
+    {
+      "id": "example_method",
+      "name": "example.method(arg)",
+      "category": "example",
+      "requiresWrites": false,
+      "summary": "A starter API entry — replace with your own.",
+      "description": "Describe what this method does, when to use it, and any important behaviour.",
+      "inputs": [
+        { "name": "arg", "type": "string", "required": true, "description": "Description of the argument." }
+      ],
+      "returns": { "description": "What the method returns.", "shape": "string" },
+      "example": { "input": "example.method('hello')", "output": "'HELLO'" }
+    }
+  ],
+  "audiences": [
+    {
+      "id": "developer",
+      "label": "Developer",
+      "sections": [
+        {
+          "id": "overview",
+          "title": "Overview",
+          "pages": [
+            {
+              "id": "intro",
+              "title": "What is this?",
+              "groups": [
+                {
+                  "title": "About",
+                  "blocks": [
+                    {
+                      "type": "text",
+                      "content": "Replace this with a description of your project. Edit docs/docs.json — no React knowledge needed."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "api",
+          "title": "API Reference",
+          "pages": [
+            {
+              "id": "api-all",
+              "title": "All methods",
+              "toolIds": ["example_method"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
